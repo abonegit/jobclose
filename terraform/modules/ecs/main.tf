@@ -117,6 +117,14 @@ resource "aws_ecs_task_definition" "app" {
       image     = var.image_url
       essential = true
 
+      readonlyRootFilesystem = true
+
+      linuxParameters = {
+        capabilities = {
+          drop = ["ALL"]
+        }
+      }
+
       portMappings = [
         {
           containerPort = 3000
