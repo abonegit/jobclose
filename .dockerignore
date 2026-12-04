@@ -8,3 +8,19 @@ dist
 !.env.example
 npm-debug.log*
 README.md
+
+# Terraform and infrastructure files
+terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+
+# Local credentials and backups
+.aws/
+.ssh/
+backups/
+*.backup
+
+# Test and coverage output
+coverage/
