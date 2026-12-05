@@ -46,11 +46,7 @@ The main components are:
 
 ### Architecture diagram
 
-The architecture diagram will illustrate the relationship between GitHub Actions, AWS authentication, the Terraform-managed infrastructure and the live application environment.
-
-**Architecture diagram:** To be added.
-
-Suggested location: `docs/architecture/jobclose-architecture.png`
+ ![JobClose AWS Architecture](docs/architecture/jobclose-architecture.drawio.png)
 
 ### Application traffic flow
 
