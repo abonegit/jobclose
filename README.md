@@ -74,17 +74,16 @@ This section will contain screenshots demonstrating that the infrastructure and 
 
 Screenshot showing the successful application deployment and running ECS service.
 
-`docs/screenshots/aws-deployment-success.png`
+![ecs service running](docs/screenshots/ecs-service-running.png)
 
 **2. JobClose application running live**
 
 Screenshot showing the application accessible through its production domain.
 
-`docs/screenshots/jobclose-live.png`
+![jobclose live](docs/screenshots/jobclose-live.png)
 
 Live application: [https://tm.abdulmalikisah.co.uk](https://tm.abdulmalikisah.co.uk)
 
-*Screenshots will be added after capturing the final deployment evidence.*
 
 ## Development workflow
 
@@ -121,9 +120,6 @@ jobclose/
 │       ├── deploy.yml
 │       └── destroy.yml
 ├── app/
-│   ├── package.json
-│   ├── package-lock.json
-│   └── src/
 ├── terraform/
 │   ├── modules/
 │   │   ├── networking/
@@ -385,25 +381,6 @@ A fresh deployment requires its own AWS configuration and supporting resources. 
 | Local application and database connectivity | Configured Docker networking and verified successful PostgreSQL connections. |
 | Preventing accidental infrastructure changes | Added manual confirmation requirements and protected GitHub environments for apply and destroy workflows. |
 
-## Project Status
-
-The main infrastructure, application deployment pipeline and container security configuration have been implemented and deployed.
-
-| Area | Status |
-|---|---|
-| Terraform infrastructure | Implemented and deployed |
-| S3 remote state and locking | Configured and used |
-| Docker multi-stage build | Built and tested |
-| Local PostgreSQL and application connectivity | Tested |
-| Local container security restrictions | Tested successfully |
-| ECS task-definition hardening | Applied and verified in AWS |
-| GitHub OIDC authentication | Configured |
-| IAM role separation | Implemented and tested |
-| GitHub Actions application deployment | Implemented |
-| Terraform deployment workflow | Implemented |
-| Apply approval and destroy confirmation | Configured |
-| ECS and RDS infrastructure | Running in AWS |
-| Independent deployment in a separate AWS account | Not yet tested |
 
 ## Conclusion
 
