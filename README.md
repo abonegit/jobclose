@@ -129,11 +129,6 @@ jobclose/
 │   │   ├── networking/
 │   │   ├── security/
 │   │   ├── iam/
-│   │   │   ├── main.tf
-│   │   │   ├── github_actions.tf
-│   │   │   ├── terraform_permissions_compute.tf
-│   │   │   ├── terraform_permissions_data.tf
-│   │   │   └── terraform_permissions_networking.tf
 │   │   ├── ecr/
 │   │   ├── rds/
 │   │   ├── ecs/
