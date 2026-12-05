@@ -1,10 +1,9 @@
 # JobClose 
 
 ## Overview
+JobClose is a job management application that helps users organise and manage job-related activities in one place, providing a central platform for handling job records and tracking their progress. This work focuses on the AWS DevOps side of JobClose, automating the deployment and management of the containerised application using modern cloud technologies.
 
-JobClose is an AWS DevOps project focused on automating the deployment and management of a containerised application.
-
-I used Terraform to provision cloud infrastructure, Docker to package the application, Amazon ECS and Fargate to run containers, and GitHub Actions with OIDC to automate deployment securely.
+I used Terraform to provision cloud infrastructure, Docker to package the application, Amazon ECS Fargate to run containers, and GitHub Actions with OIDC to automate deployment securely.
 
 During the project, I worked through challenges involving Terraform state management, IAM permissions, container networking, database connectivity, CI/CD security and production deployment controls. I also introduced and tested additional container hardening measures.
 
@@ -68,7 +67,7 @@ The main components are:
 
 ## Deployment Evidence
 
-This section will contain screenshots demonstrating that the infrastructure and application are successfully deployed.
+This section contains screenshots demonstrating that the infrastructure and application are successfully deployed.
 
 **1. Successful AWS deployment**
 
@@ -294,7 +293,6 @@ The `.env` file is excluded from Git because it contains environment-specific co
 
 Configure the required database and application variables locally. At minimum, Docker Compose requires `POSTGRES_PASSWORD` to be set.
 
-Never commit credentials or real environment files to the repository.
 
 ### 3. Start PostgreSQL
 
