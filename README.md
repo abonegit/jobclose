@@ -1,4 +1,4 @@
-# JobClose – AWS DevOps Project
+# JobClose 
 
 ## Overview
 
